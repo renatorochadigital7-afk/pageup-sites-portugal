@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pageup-mark" x1="14" y1="49" x2="48" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7898B6"/>
+      <stop offset="1" stop-color="#B7CBDD"/>
+    </linearGradient>
+  </defs>
+  <path d="M14.5 8.5h22.8L49 20.2v30.2a5.1 5.1 0 0 1-5.1 5.1H14.5a5.1 5.1 0 0 1-5.1-5.1V13.6a5.1 5.1 0 0 1 5.1-5.1Z" stroke="#9AAFC2" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M36.9 9.2v10.3a1.8 1.8 0 0 0 1.8 1.8H48" stroke="#9AAFC2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.9 22.8h10.3M16.9 28.3h7.1" stroke="#73889C" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="m15.9 45.8 11.2-10.5 7.1 6.1 12.9-15.3" stroke="url(#pageup-mark)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39.8 26.1h7.7v7.7" stroke="url(#pageup-mark)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
