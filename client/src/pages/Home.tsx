@@ -133,6 +133,10 @@ export default function Home() {
               ))}
             </div>
 
+            <p className="plan-payment-note">
+              50% do valor é pago no momento da contratação. Os restantes 50% são pagos após a conclusão do site, no momento da migração. Após a confirmação do pagamento final, enviamos os dados de acesso.
+            </p>
+
             <div className="included-panel">
               <div className="included-panel__heading">
                 <p className="eyebrow"><span className="eyebrow__spark" />EM TODAS AS SOLUÇÕES</p>

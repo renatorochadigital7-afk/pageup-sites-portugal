@@ -12,8 +12,8 @@
     "test": "vitest run",
     "db:push": "drizzle-kit generate && drizzle-kit migrate",
     "db:migrate": "drizzle-kit migrate",
-    "dev:static": "vite --host 0.0.0.0 --port ${PORT:-3000} --strictPort",
-    "build:static": "vite build"
+    "dev:static": "PAGEUP_STATIC_PREVIEW=1 vite --host 0.0.0.0 --port ${PORT:-3000} --strictPort",
+    "build:static": "PAGEUP_STATIC_PREVIEW=1 vite build"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1194.0",
@@ -70,6 +70,7 @@
     "mysql2": "^3.27.0",
     "nanoid": "^5.1.16",
     "next-themes": "^0.4.6",
+    "nitro": "3.0.26122300",
     "react": "^19.3.1",
     "react-day-picker": "^9.14.0",
     "react-dom": "^19.3.1",

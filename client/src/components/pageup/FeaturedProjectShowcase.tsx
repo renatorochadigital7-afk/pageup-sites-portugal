@@ -1,59 +1,79 @@
-import { ArrowUpRight, LockKeyhole } from "lucide-react";
+import { ArrowRight, ArrowUpRight, LockKeyhole } from "lucide-react";
 
 const smileMoreUrl = "https://www.smilemoreporto.pt/";
 
 export default function FeaturedProjectShowcase() {
   return (
-    <div className="featured-showcase" aria-label="Projecto em destaque: Smile More Clinic">
+    <div className="featured-showcase">
       <div className="featured-showcase__halo featured-showcase__halo--outer" aria-hidden="true" />
       <div className="featured-showcase__halo featured-showcase__halo--inner" aria-hidden="true" />
       <div className="showcase-stamp" aria-hidden="true">
         <span className="showcase-stamp__dot" />
-        WEBSITE REAL <i>·</i> PROJECTO PAGEUP
+        PAGEUP SITES <i>·</i> PORTUGAL
       </div>
 
-      <div className="browser-window browser-window--hero">
+      <div className="browser-window browser-window--hero" aria-hidden="true">
         <div className="browser-window__bar">
-          <div className="browser-window__dots" aria-hidden="true"><i /><i /><i /></div>
+          <div className="browser-window__dots"><i /><i /><i /></div>
           <div className="browser-window__address">
-            <LockKeyhole size={12} aria-hidden="true" />
-            <span>smilemoreporto.pt</span>
+            <LockKeyhole size={12} />
+            <span>pt.pageupsites.com</span>
           </div>
-          <a
-            className="browser-window__external"
-            href={smileMoreUrl}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Abrir o website Smile More Clinic"
-          >
-            <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
+          <span className="browser-window__external"><ArrowUpRight size={16} /></span>
         </div>
-        <a
-          className="browser-window__screen"
-          href={smileMoreUrl}
-          target="_blank"
-          rel="noreferrer"
-          aria-label="Visitar o website Smile More Clinic"
-        >
+
+        <div className="hero-site-preview">
+          <div className="hero-site-preview__header">
+            <span className="hero-site-preview__brand"><strong>PageUp</strong><i>Sites</i></span>
+            <div className="hero-site-preview__nav"><span>Projectos</span><span>Soluções</span><span>Contacto</span></div>
+            <span className="hero-site-preview__contact">Fale connosco <ArrowUpRight size={11} /></span>
+          </div>
+
+          <div className="hero-site-preview__main">
+            <div className="hero-site-preview__copy">
+              <span className="hero-site-preview__eyebrow">CRIAÇÃO DE SITES · PORTUGAL</span>
+              <h2>Sites e landing pages para marcas reais.</h2>
+              <p>Websites profissionais, responsivos e pensados para apresentar o valor do seu negócio.</p>
+              <span className="hero-site-preview__button">Conheça as soluções <ArrowRight size={12} /></span>
+            </div>
+            <div className="hero-site-preview__art">
+              <span className="hero-site-preview__art-label">PAGEUP SITES · PORTUGAL</span>
+              <strong>Sites<br /><em>para a sua marca.</em></strong>
+              <span className="hero-site-preview__art-note">Profissionais. Responsivos.</span>
+              <span className="hero-site-preview__art-orb" />
+            </div>
+          </div>
+
+          <div className="hero-site-preview__footer">
+            <span><i>01</i> Landing pages</span>
+            <span><i>02</i> OnePage</span>
+            <span><i>03</i> Websites institucionais</span>
+          </div>
+        </div>
+      </div>
+
+      <a
+        className="hero-project-card"
+        href={smileMoreUrl}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Abrir o website da Smile More Clinic, clínica de medicina dentária no Porto"
+      >
+        <span className="hero-project-card__image">
           <img
             src="/portfolio/smile-more-20261113.webp"
-            alt="Captura do website Smile More Clinic, clínica de medicina dentária no Porto"
+            alt=""
             fetchPriority="high"
           />
-        </a>
-      </div>
-
-      <div className="featured-caption">
-        <span className="featured-caption__mark" aria-hidden="true">
-          <img src="/images/pageup-sites-mark.svg" alt="" />
         </span>
-        <span className="featured-caption__copy">
+        <span className="hero-project-card__copy">
+          <span className="hero-project-card__eyebrow">PROJETO EM DESTAQUE</span>
           <strong>Smile More Clinic</strong>
-          <small>Medicina dentária · Porto</small>
+          <span className="hero-project-card__category">Medicina dentária · Porto</span>
+          <span className="hero-project-card__visit">Visitar website <ArrowUpRight size={13} aria-hidden="true" /></span>
         </span>
-        <span className="featured-caption__index">03 <i>/ 12</i></span>
-      </div>
+      </a>
+
       <span className="featured-showcase__orbit-dot featured-showcase__orbit-dot--one" aria-hidden="true" />
       <span className="featured-showcase__orbit-dot featured-showcase__orbit-dot--two" aria-hidden="true" />
     </div>

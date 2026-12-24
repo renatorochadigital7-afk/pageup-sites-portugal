@@ -6,6 +6,7 @@ import { toast } from "sonner";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { loginErrorMessage } from "./const";
+import ConsentManager from "./components/pageup/ConsentManager";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 
@@ -47,6 +48,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <Router />
+          <ConsentManager />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
