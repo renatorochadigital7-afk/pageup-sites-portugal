@@ -12,8 +12,9 @@ Criar um website demonstrativo, responsivo e editável para a PageUp Sites Portu
 - Apresentar a PageUp Sites Portugal num site próprio e autónomo; dizer claramente que a PageUp é uma empresa brasileira, já activa no Brasil, e que agora atende empresas em Portugal remotamente na criação de sites. Não apresentar a página como mera tradução ou localização do site brasileiro.
 - Preservar os três serviços, preços e condições portuguesas: Landing page — € 200; OnePage até 6 secções — € 300; Website institucional até 6 páginas — € 500.
 - Preservar os benefícios descritos: website rápido, seguro e responsivo; alojamento gratuito na Vercel; publicação com GitHub; conversa inicial sem compromisso; domínio próprio e serviços externos poderão ter custos.
-- Manter os conteúdos concretos dos planos e etapas do processo, sem criar funcionalidades, garantias, métricas, avaliações, testemunhos ou resultados não fornecidos.
+- Manter os conteúdos concretos dos planos e etapas do processo, sem criar funcionalidades, garantias, métricas, avaliações, testemunhos ou resultados não fornecidos. Não atribuir à PageUp a nota nem as avaliações da Digital Rocha Ads.
 - O contacto é feito exclusivamente através do WhatsApp, para o número existente +55 77 98818-0629, com mensagens pré-preenchidas adequadas ao serviço/plano. Não criar formulário, backend, armazenamento ou autenticação.
+- Incluir uma chamada estática e acessível para os resultados de pesquisa da PageUp no Google, usando `https://share.google/stfsXjhigvcOAX1Qq`; rotulá-la como pesquisa/resultados, não como ficha verificada do Perfil da Empresa, até existir um URL directo confirmado.
 - Processo em três etapas: escolher a solução; partilhar/alinhár os detalhes; avançar para uma presença digital profissional.
 
 ## Projectos reais

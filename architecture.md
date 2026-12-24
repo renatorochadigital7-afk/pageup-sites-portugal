@@ -3,11 +3,12 @@
 ## Arquitectura
 - Projecto Web gerido, React 19 + TypeScript + Vite, estático e sem servidor ou base de dados; a única página de conteúdo é `/`.
 - Idioma único `pt-PT`; sem resolução regional, /pt, selector de país ou navegação para o projecto brasileiro.
-- Conteúdo da página, preços, portfolio e mensagens WhatsApp ficam em `client/src/content/pageupPortugal.ts`, separados dos componentes de apresentação.
-- Componentes de página em `client/src/components/pageup/` (cabeçalho, hero, browser showcase, portfolio, planos, processo, contacto e rodapé); `client/src/pages/Home.tsx` compõe a experiência.
+- Conteúdo da página, preços, portfolio, URL de pesquisa Google e mensagens WhatsApp ficam em `client/src/content/pageupPortugal.ts`, separados dos componentes de apresentação.
+- Componentes reutilizáveis em `client/src/components/pageup/`; `client/src/pages/Home.tsx` compõe cabeçalho, hero, portfolio, planos, processo, contacto, chamada Google e rodapé.
 - Capturas e fotografias fornecidas vivem em `client/public/portfolio/`; identidade visual em `client/public/images/` e favicon local em `client/public/`. Nenhum asset visual depende de um caminho temporário ou de imagem remota.
 - Projectos estruturados como uma lista única de 12 entradas com nome, URL real, categoria e tipo de imagem (`website` ou `photo`). A distinção do tipo evita molduras de navegador em AME e Hard Metal.
 - A única acção de contacto abre `https://wa.me/5577988180629` com mensagem pré-preenchida. Sem APIs, contas, formulários, armazenamento ou analytics adicionado.
+- A chamada Google é estática e abre em novo separador os resultados de pesquisa partilhados para a PageUp; não exibe nota, contagem de avaliações nem afirma que o URL seja uma ficha verificada.
 - `public/manus-routes.json` lista somente `/`. O starter mantém o seu fallback de página inexistente; não existe uma página Portugal em `/pt`.
 
 ## Direcção de design
@@ -30,6 +31,7 @@
 - **Soluções:** três cartões comparáveis, com € 200, € 300 e € 500, os limites exactos dos planos e chamadas WhatsApp específicas. Explicitar alojamento gratuito na Vercel, publicação com GitHub e possíveis custos de domínio/serviços externos.
 - **Processo:** diagrama CSS/HTML, sem imagem remota, com os três passos já fornecidos.
 - **Contacto:** CTA WhatsApp com mensagem geral e o número existente. Não incluir campos de formulário.
+- **Google:** cartão responsivo depois do contacto, com chamada “Ver resultados no Google”, usando o URL partilhado pelo proprietário e sem atribuir à PageUp as avaliações mostradas no site de referência da Digital Rocha Ads.
 
 ## Responsividade e acessibilidade
 - Cabeçalho com menu móvel controlável por botão e `aria-expanded`; links e CTAs funcionam por toque e teclado.

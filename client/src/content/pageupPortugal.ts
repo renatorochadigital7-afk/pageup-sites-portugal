@@ -173,6 +173,7 @@ export const processSteps = [
   },
 ];
 
+export const pageupGoogleSearchUrl = "https://share.google/stfsXjhigvcOAX1Qq";
 export const whatsappNumber = "+55 77 98818-0629";
 const whatsappEndpoint = "https://wa.me/5577988180629";
 

@@ -220,6 +220,15 @@ img { display: block; max-width: 100%; }
 .contact-card__side > a span { color: #738096; font-weight: 500; }
 .contact-card__side-mark { margin-top: auto; padding-top: 26px; color: #9ba5b5; font-size: 11px; font-weight: 700; letter-spacing: .14em; }
 
+.google-presence { padding: 0 0 82px; background: #fff; }
+.google-presence__card { display: grid; grid-template-columns: 50px minmax(0,1fr) auto; align-items: center; gap: 18px; padding: 25px 29px; border: 1px solid #e1e7f1; border-radius: 18px; background: linear-gradient(110deg,#f9fbff 0%,#f3f8fb 100%); }
+.google-presence__mark { display: grid; width: 46px; height: 46px; place-items: center; border-radius: 14px; background: #e9efff; color: var(--brand); }
+.google-presence__copy .eyebrow { margin-bottom: 8px; font-size: 10px; }
+.google-presence__copy h2 { margin: 0; color: var(--ink); font-size: clamp(20px,2.2vw,26px); letter-spacing: -.055em; }
+.google-presence__copy > p:last-child { margin: 7px 0 0; color: var(--ink-soft); font-size: 13px; line-height: 1.6; }
+.google-presence__link { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 12px 16px; border: 1px solid #d9dfeb; border-radius: 999px; background: #fff; color: var(--ink); font-size: 12px; font-weight: 700; transition: border-color .2s ease, color .2s ease, transform .2s ease; }
+.google-presence__link:hover { transform: translateY(-1px); border-color: var(--brand); color: var(--brand); }
+
 .site-footer { border-top: 1px solid #e8ebef; background: #fff; }
 .site-footer__inner { display: grid; min-height: 115px; grid-template-columns: 1.2fr 1fr 1fr auto; align-items: center; gap: 15px 25px; padding-block: 19px; }
 .brand-lockup--footer { min-width: 0; }
@@ -358,6 +367,12 @@ img { display: block; max-width: 100%; }
   .contact-card__side { min-height: 160px; padding: 20px 0 0; border-top: 1px solid rgba(49,91,232,.14); border-left: 0; }
   .contact-card__bubble { margin: 11px 0 9px; }
   .contact-card__side-mark { padding-top: 15px; }
+  .google-presence { padding-bottom: 58px; }
+  .google-presence__card { grid-template-columns: 40px minmax(0,1fr); gap: 12px; padding: 20px 17px; border-radius: 16px; }
+  .google-presence__mark { width: 40px; height: 40px; }
+  .google-presence__copy h2 { font-size: 20px; }
+  .google-presence__copy > p:last-child { font-size: 12px; }
+  .google-presence__link { grid-column: 2; justify-self: start; padding: 10px 13px; }
   .site-footer__inner { grid-template-columns: 1fr auto; gap: 13px 12px; padding-block: 21px; }
   .site-footer__inner > p { grid-column: 1 / -1; grid-row: 2; }
   .site-footer__links { grid-column: 1 / -1; grid-row: 3; gap: 16px; }

@@ -5,13 +5,14 @@ import {
   Check,
   Globe2,
   MessageCircle,
+  Search,
   ShieldCheck,
   Smartphone,
 } from "lucide-react";
 import FeaturedProjectShowcase from "../components/pageup/FeaturedProjectShowcase";
 import ProjectCard from "../components/pageup/ProjectCard";
 import SiteHeader from "../components/pageup/SiteHeader";
-import { plans, portfolio, processSteps, whatsappNumber, whatsappUrl } from "../content/pageupPortugal";
+import { pageupGoogleSearchUrl, plans, portfolio, processSteps, whatsappNumber, whatsappUrl } from "../content/pageupPortugal";
 
 const generalContact = whatsappUrl(
   "Olá! Vi o site da PageUp Sites Portugal e gostaria de falar sobre o meu projeto.",
@@ -202,6 +203,29 @@ export default function Home() {
                 <a href={generalContact} target="_blank" rel="noreferrer">WhatsApp <span>{whatsappNumber}</span><ArrowUpRight size={15} aria-hidden="true" /></a>
                 <span className="contact-card__side-mark">PAGEUP / PORTUGAL</span>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="google-presence" aria-labelledby="google-presence-title">
+          <div className="site-shell">
+            <div className="google-presence__card">
+              <div className="google-presence__mark" aria-hidden="true">
+                <Search size={21} />
+              </div>
+              <div className="google-presence__copy">
+                <p className="eyebrow"><span className="eyebrow__spark" />PAGEUP NO GOOGLE</p>
+                <h2 id="google-presence-title">Pesquise a PageUp no Google.</h2>
+                <p>Consulte os resultados de pesquisa relacionados com a PageUp no Google.</p>
+              </div>
+              <a
+                className="google-presence__link"
+                href={pageupGoogleSearchUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver resultados no Google <ArrowUpRight size={16} aria-hidden="true" />
+              </a>
             </div>
           </div>
         </section>
