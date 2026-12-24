@@ -18,14 +18,14 @@
 - **Elementos de assinatura:** moldura de navegador clara com domínio real; halos concêntricos e reflexos suaves inspirados na luz atlântica; um pequeno selo editorial que marca cada trabalho como projecto real PageUp.
 - **Filosofia de interacção:** navegação simples, âncoras claras, links de projecto visíveis e WhatsApp como contacto directo. Estados de foco fortes; nenhum comportamento depende de hover.
 - **Animação:** entrada breve do showcase com escala/perspectiva subtil e deslocamento vertical; microtransições de 180–300 ms em botões e cartões; sem parallax forçado. Desactivar movimentos não essenciais com `prefers-reduced-motion`.
-- **Sistema tipográfico:** DM Sans para navegação, corpo e informação; DM Serif Display para títulos e palavras de acento editorial. Títulos grandes e compactos no desktop, dimensionados fluidamente; corpo confortável e rótulos pequenos com espaçamento generoso.
-- **Essência da marca:** criação de websites claros e profissionais para empresas e profissionais que querem uma presença digital própria. Personalidade: segura, luminosa, próxima.
-- **Voz da marca:** directa, confiante e concreta, em português europeu; sem promessas de conversão ou resultados. Exemplos: “A sua marca merece ser lembrada.” / “Websites reais. Negócios com presença.”
+- **Sistema tipográfico:** DM Sans para navegação, corpo e informação; DM Serif Display para títulos e palavras de acento editorial. Títulos grandes e compactos no desktop, dimensionados fluidamente; corpo, navegação, metadados e chamadas pequenas ampliados para leitura confortável em desktop e mobile.
+- **Essência da marca:** empresa brasileira com actividade no Brasil que agora atende empresas em Portugal remotamente, através da criação de sites; presença digital clara e profissional. Personalidade: segura, luminosa, próxima.
+- **Voz da marca:** directa, confiante e concreta, em português europeu; comunicar a origem brasileira e o atendimento remoto em Portugal sem alegações de presença física local ou promessas de resultados. Exemplos: “A sua marca merece ser lembrada.” / “Uma equipa brasileira, agora também a criar sites para Portugal.”
 - **Wordmark e logótipo:** usar o símbolo SVG PageUp fornecido ao lado do wordmark tipográfico “PageUp Sites”, tratado como identidade própria e não como texto rasterizado.
 - **Cor de assinatura:** azul-cobalto `#315BE8`, usado em CTAs, setas, etiquetas e pequenos acentos.
 
 ## Composição da página
-- **Hero:** headline PT-PT e CTA para portfolio/WhatsApp, preço inicial € 200 e browser mockup de grande formato com a captura local real de Lead Odonto. A barra exibe `leadodonto.com.br`; a legenda identifica Lead Odonto como projecto PageUp e liga ao website original.
+- **Hero:** headline PT-PT e CTA para portfolio/WhatsApp, preço inicial € 200 e browser mockup de grande formato com a captura local real de Smile More Clinic. A barra exibe `smilemoreporto.pt`; a legenda identifica o projecto no Porto e liga ao website original. Lead Odonto permanece no portfólio.
 - **Projectos:** manter os 12 projectos com links e categorias reais, com Smile More Clinic imediatamente reconhecível como projecto no Porto. Imagens grandes e horizontais; screenshots com moldura coerente e endereço do site; AME e Hard Metal são apresentadas como fotografias.
 - **Soluções:** três cartões comparáveis, com € 200, € 300 e € 500, os limites exactos dos planos e chamadas WhatsApp específicas. Explicitar alojamento gratuito na Vercel, publicação com GitHub e possíveis custos de domínio/serviços externos.
 - **Processo:** diagrama CSS/HTML, sem imagem remota, com os três passos já fornecidos.

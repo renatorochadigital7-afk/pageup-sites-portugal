@@ -27,7 +27,7 @@ export default function SiteHeader() {
           <img src="/images/pageup-sites-mark.svg" alt="" />
           <span className="brand-lockup__wordmark">
             <strong>PageUp<span>Sites</span></strong>
-            <small>PORTUGAL · DIGITAL</small>
+            <small>BRASIL · PORTUGAL</small>
           </span>
         </a>
 

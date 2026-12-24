@@ -8,7 +8,7 @@ import {
   ShieldCheck,
   Smartphone,
 } from "lucide-react";
-import LeadShowcase from "../components/pageup/LeadShowcase";
+import FeaturedProjectShowcase from "../components/pageup/FeaturedProjectShowcase";
 import ProjectCard from "../components/pageup/ProjectCard";
 import SiteHeader from "../components/pageup/SiteHeader";
 import { plans, portfolio, processSteps, whatsappNumber, whatsappUrl } from "../content/pageupPortugal";
@@ -27,10 +27,10 @@ export default function Home() {
           <div className="site-shell">
             <div className="hero-layout">
               <div className="hero-copy">
-                <p className="eyebrow"><span className="eyebrow__spark" />DESIGN DIGITAL · CRIAÇÃO DE WEBSITES</p>
+                <p className="eyebrow"><span className="eyebrow__spark" />EMPRESA BRASILEIRA · ATENDIMENTO REMOTO EM PORTUGAL</p>
                 <h1 id="hero-title">A sua marca<br /><em>merece ser lembrada.</em></h1>
                 <p className="hero-copy__description">
-                  Websites modernos, rápidos e responsivos para apresentar a sua empresa e dar visibilidade à sua marca.
+                  A PageUp é uma empresa brasileira, já activa no Brasil e agora também a atender Portugal remotamente com criação de sites.
                 </p>
                 <div className="hero-actions">
                   <a className="button button--primary" href="#projectos">
@@ -46,7 +46,7 @@ export default function Home() {
                   <strong>€ 200</strong>
                 </div>
               </div>
-              <LeadShowcase />
+              <FeaturedProjectShowcase />
             </div>
             <a className="hero-scroll" href="#projectos">
               <span>Uma selecção de projetos reais</span>
@@ -211,9 +211,9 @@ export default function Home() {
         <div className="site-shell site-footer__inner">
           <a className="brand-lockup brand-lockup--footer" href="#inicio" aria-label="PageUp Sites Portugal — voltar ao início">
             <img src="/images/pageup-sites-mark.svg" alt="" />
-            <span className="brand-lockup__wordmark"><strong>PageUp<span>Sites</span></strong><small>PORTUGAL · DIGITAL</small></span>
+            <span className="brand-lockup__wordmark"><strong>PageUp<span>Sites</span></strong><small>BRASIL · PORTUGAL</small></span>
           </a>
-          <p>Design e desenvolvimento de websites.</p>
+          <p>Empresa brasileira, agora também a atender Portugal remotamente na criação de sites.</p>
           <div className="site-footer__links">
             <a href="#projectos">Projetos</a><a href="#solucoes">Soluções</a><a href="#processo">Processo</a>
           </div>

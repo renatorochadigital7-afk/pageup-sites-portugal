@@ -9,7 +9,7 @@ Criar um website demonstrativo, responsivo e editável para a PageUp Sites Portu
 - A navegação liga às secções da própria página: Projectos, Soluções, Processo e Contacto.
 
 ## Conteúdo e exactidão
-- Apresentar a PageUp Sites Portugal de forma autónoma; não a descrever como mera tradução ou extensão do site brasileiro.
+- Apresentar a PageUp Sites Portugal num site próprio e autónomo; dizer claramente que a PageUp é uma empresa brasileira, já activa no Brasil, e que agora atende empresas em Portugal remotamente na criação de sites. Não apresentar a página como mera tradução ou localização do site brasileiro.
 - Preservar os três serviços, preços e condições portuguesas: Landing page — € 200; OnePage até 6 secções — € 300; Website institucional até 6 páginas — € 500.
 - Preservar os benefícios descritos: website rápido, seguro e responsivo; alojamento gratuito na Vercel; publicação com GitHub; conversa inicial sem compromisso; domínio próprio e serviços externos poderão ter custos.
 - Manter os conteúdos concretos dos planos e etapas do processo, sem criar funcionalidades, garantias, métricas, avaliações, testemunhos ou resultados não fornecidos.
@@ -18,16 +18,16 @@ Criar um website demonstrativo, responsivo e editável para a PageUp Sites Portu
 
 ## Projectos reais
 Preservar os 12 projectos e os respectivos links, nomes e categorias: AME Ar-Condicionado (`https://www.amearcondicionado.com.br/`), Ponte São João (`https://www.pontesaojoao.com.br/`), Smile More Clinic (`https://www.smilemoreporto.pt/`), Vita Sorriso Implantes (`https://vitaodontoimplantes.com.br/`), Lead Odonto (`https://www.leadodonto.com.br/`), Moov Vídeo (`https://www.moovvideo.com/`), M Films (`https://www.mfilms.com.br/`), Agency Ads (`https://agencyads.com.br/`), Marckenna Paraguay (`https://www.marckennapy.com/`), Workfreela (`https://www.workfreela.com.br/`), Agência Digital Rocha (`https://www.agenciadigitalrocha.com.br/`) e Hard Metal (`https://www.hardmetal.com.br/`).
-- A hero destaca o asset real fornecido de Lead Odonto, em grande escala dentro de uma moldura de navegador legível, com o domínio verdadeiro `leadodonto.com.br` e a identificação de projecto PageUp. Não substituir por imagem genérica ou gerada.
-- Smile More Clinic permanece visível e identificada como projecto de medicina dentária no Porto.
+- A hero destaca o asset real fornecido de Smile More Clinic, em grande escala dentro de uma moldura de navegador legível, com o domínio verdadeiro `smilemoreporto.pt` e a identificação do projecto no Porto. Não substituir por imagem genérica ou gerada.
+- Lead Odonto permanece visível e identificada como projecto de marketing dentário no portfólio.
 - Usar os assets fornecidos localmente. AME Ar-Condicionado e Hard Metal são fotografias de projectos: identificá-las como fotografias, sem moldura falsa de screenshot. Os outros dez assets são capturas de websites.
 - Cada cartão preserva nome, categoria, número, imagem apropriada e ligação externa real.
 
 ## Experiência visual e acessibilidade
 - Redesenho substancialmente distinto do site brasileiro: experiência luminosa, cinematográfica, premium e profissional, sem tema escuro.
-- Uma composição editorial assimétrica usa tipografia expressiva, profundidade subtil e o browser real de Lead Odonto como prova principal.
+- Uma composição editorial assimétrica usa tipografia expressiva, profundidade subtil e o browser real de Smile More Clinic como prova principal.
 - Abaixo da hero, apresentar portfólio com pré-visualizações grandes, soluções/preços comparáveis, processo e contacto final.
-- Navegação móvel funcional; sem overflow horizontal; imagens com proporção apropriada; textos alternativos coerentes com capturas ou fotografias; landmarks semânticos, foco de teclado e contraste legível.
+- Navegação móvel funcional; sem overflow horizontal; imagens com proporção apropriada; textos alternativos coerentes com capturas ou fotografias; landmarks semânticos, foco de teclado, contraste legível e tipografia ampliada para uma leitura confortável em todos os ecrãs.
 - Animações discretas devem respeitar `prefers-reduced-motion`.
 
 ## Restrições de publicação e dados
