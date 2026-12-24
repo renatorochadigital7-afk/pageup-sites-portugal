@@ -30,6 +30,7 @@ Preservar os 12 projectos e os respectivos links, nomes e categorias: AME Ar-Con
 - Abaixo da hero, apresentar portfólio com pré-visualizações grandes, soluções/preços comparáveis, processo e contacto final.
 - Navegação móvel funcional; sem overflow horizontal; imagens com proporção apropriada; textos alternativos coerentes com capturas ou fotografias; landmarks semânticos, foco de teclado, contraste legível e tipografia ampliada para uma leitura confortável em todos os ecrãs.
 - Animações discretas devem respeitar `prefers-reduced-motion`.
+- Manter na Home um botão flutuante de WhatsApp circular, fixo a 24 px da direita e do fundo, com 44 × 44 px, ícone branco de 24 px em fundo `#25D366` e rótulo acessível em PT-PT. Reutilizar exactamente o endpoint e a mensagem geral já configurados no conteúdo Portugal. Em dispositivos que suportam hover, usar `#20bd5a`, elevação de 4 px e sombra reforçada com transição de 300 ms; sem pulso e sem elevação quando `prefers-reduced-motion` estiver activo. Garantir adaptação responsiva sem overflow nem obstrução relevante do conteúdo.
 
 ## Restrições de publicação e dados
 - O Preview é apenas um rascunho. Não publicar, reivindicar ou alterar domínios.

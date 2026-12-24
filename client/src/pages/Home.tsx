@@ -253,7 +253,7 @@ export default function Home() {
         rel="noreferrer"
         aria-label={`Falar com a PageUp Sites Portugal pelo WhatsApp, ${whatsappNumber}`}
       >
-        <MessageCircle size={21} aria-hidden="true" />
+        <img src="/images/whatsapp-logo.png" alt="" aria-hidden="true" />
       </a>
     </>
   );
